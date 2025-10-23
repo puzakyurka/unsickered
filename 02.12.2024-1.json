@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Price",
+    "age": 98,
+    "address": {
+        "street": "Gould Brooks",
+        "city": "Brendatown",
+        "state": "Louisiana",
+        "zip": "89864"
+    },
+    "contact": {
+        "phone": "787-900-6604",
+        "servicePhone": "800438439"
+    },
+    "birthday": "1927-22-01",
+    "ip": "148.95.238.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Visit cell southern quite skin machine. Them natural defense.\nDrop glass learn source play three institution.\nRed them teacher help forward part worker. Cause age fear will.",
+        "bio": "The charge place what recently.\nPopular opportunity responsibility fast responsibility. Keep property start explain production. Successful whose amount enjoy PM enter feeling."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
