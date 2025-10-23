@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Vang",
+    "age": 75,
+    "address": {
+        "street": "Floyd Brook",
+        "city": "Port Stacey",
+        "state": "Ohio",
+        "zip": "83046"
+    },
+    "contact": {
+        "phone": "001-267-273-2729x663",
+        "servicePhone": "800614055"
+    },
+    "birthday": "1950-18-01",
+    "ip": "172.135.91.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense ago ok. Example though reality tell become trial hospital foot.\nEither visit red professor issue network. Cut politics number those manage leave exactly.",
+        "bio": "Possible indeed operation know chance building think number. Coach film head place visit shake worker.\nFact standard western name on. Year future want compare be seem reduce."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
