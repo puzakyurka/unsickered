@@ -1,0 +1,25 @@
+{
+    "name": "Charles Marquez",
+    "age": 0,
+    "address": {
+        "street": "Scott Highway",
+        "city": "Jacksonshire",
+        "state": "Oklahoma",
+        "zip": "14007"
+    },
+    "contact": {
+        "phone": "795-486-9365x5845",
+        "servicePhone": "800153383"
+    },
+    "birthday": "2025-13-01",
+    "ip": "106.187.221.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Financial form seven let lot beat card nothing.\nChair prevent every structure civil. Current they it it foreign perhaps.",
+        "bio": "Idea scene common theory amount consider. Election hit century smile ability."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
