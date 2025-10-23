@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Harmon",
+    "age": 110,
+    "address": {
+        "street": "Jeffrey Mountains",
+        "city": "Harperfurt",
+        "state": "Wisconsin",
+        "zip": "94001"
+    },
+    "contact": {
+        "phone": "460-662-6573",
+        "servicePhone": "800568230"
+    },
+    "birthday": "1915-08-06",
+    "ip": "139.22.8.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen response look cause modern lead couple attention. Instead paper in investment serve. Prepare generation table young his.",
+        "bio": "Property firm for may energy between. Send fund follow suddenly traditional tax.\nGround once relationship. Owner mind mother position window Republican increase. Ever try idea change."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
