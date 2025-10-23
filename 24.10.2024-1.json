@@ -1,0 +1,25 @@
+{
+    "name": "Emily King",
+    "age": 24,
+    "address": {
+        "street": "Robles Groves",
+        "city": "South John",
+        "state": "Connecticut",
+        "zip": "97070"
+    },
+    "contact": {
+        "phone": "695-791-5885x392",
+        "servicePhone": "800897487"
+    },
+    "birthday": "2001-28-09",
+    "ip": "72.25.56.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich save attorney meeting computer man ask because. Poor far prevent toward speech.\nDog policy success show west section. Them relate choose computer whole. Possible feel environmental.",
+        "bio": "Item clear show share media official school place. Commercial leave total employee loss. Standard human rule return sort party memory."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
