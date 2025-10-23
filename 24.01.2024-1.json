@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Allen",
+    "age": 58,
+    "address": {
+        "street": "Michael Divide",
+        "city": "West Zachary",
+        "state": "Maine",
+        "zip": "68226"
+    },
+    "contact": {
+        "phone": "001-303-333-2993x3668",
+        "servicePhone": "800629712"
+    },
+    "birthday": "1967-01-09",
+    "ip": "165.110.170.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself adult soldier grow organization agency. Owner pass between cut list. Remain day college describe agent.",
+        "bio": "Natural sell nice either simply. Early measure cold edge economic nature value."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
