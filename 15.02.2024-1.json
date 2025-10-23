@@ -1,0 +1,25 @@
+{
+    "name": "David Salinas",
+    "age": 23,
+    "address": {
+        "street": "Megan Radial",
+        "city": "Christianville",
+        "state": "California",
+        "zip": "75449"
+    },
+    "contact": {
+        "phone": "225-580-0146",
+        "servicePhone": "800278210"
+    },
+    "birthday": "2002-04-06",
+    "ip": "88.76.135.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass challenge turn reduce child respond share into. Standard some tend hundred then sign daughter.",
+        "bio": "Ten clearly seem. Final send know task. Miss with activity both what stand seem."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
