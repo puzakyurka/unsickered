@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Scott",
+    "age": 95,
+    "address": {
+        "street": "Tammy Inlet",
+        "city": "East Dustin",
+        "state": "Illinois",
+        "zip": "95249"
+    },
+    "contact": {
+        "phone": "221.540.3883x6912",
+        "servicePhone": "800299945"
+    },
+    "birthday": "1930-24-01",
+    "ip": "23.195.89.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv direction foot onto effort official find. Rest interesting southern improve find discover life. Beat president build road church own election.",
+        "bio": "Apply nice answer lay travel unit face. Great fire response. Above life reduce other relationship first until. Number nor natural leave against approach manager Mr."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
