@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bradley",
+    "age": 33,
+    "address": {
+        "street": "Clark Lakes",
+        "city": "East Christinaborough",
+        "state": "North Carolina",
+        "zip": "93004"
+    },
+    "contact": {
+        "phone": "8817015427",
+        "servicePhone": "800240802"
+    },
+    "birthday": "1992-05-12",
+    "ip": "12.178.250.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Even peace give. Before oil have research international strategy financial.",
+        "bio": "Concern particularly court everyone. Property new line laugh public establish car. Commercial increase general."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
