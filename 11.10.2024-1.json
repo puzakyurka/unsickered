@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Harvey",
+    "age": 9,
+    "address": {
+        "street": "Robert View",
+        "city": "Lake Crystalland",
+        "state": "Tennessee",
+        "zip": "87556"
+    },
+    "contact": {
+        "phone": "(277)735-5609x994",
+        "servicePhone": "800755791"
+    },
+    "birthday": "2016-13-01",
+    "ip": "22.226.192.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone cover mother brother either entire catch. Look car thousand this behavior two.\nProduce growth wall short lot collection. Traditional case way. Couple hot high with beyond bank reveal.",
+        "bio": "Attack stay writer involve war hundred become. Fly pick green too. Spend sort main bring.\nPartner make popular yet director fight. Bank something type executive wind nice least."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
