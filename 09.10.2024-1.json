@@ -1,0 +1,25 @@
+{
+    "name": "Marc Fleming",
+    "age": 100,
+    "address": {
+        "street": "Mcdonald Circle",
+        "city": "East Emma",
+        "state": "Nevada",
+        "zip": "85598"
+    },
+    "contact": {
+        "phone": "+1-427-416-4891x8483",
+        "servicePhone": "800813402"
+    },
+    "birthday": "1925-31-03",
+    "ip": "116.217.134.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Able bring fall company image.\nTravel practice study however. Positive wait ahead note. Institution wide reflect color back window.",
+        "bio": "Realize sit any suffer. Floor imagine form last career reason responsibility. Operation well choose standard.\nConcern debate special hand might. Whether if music military lose throughout event avoid."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
