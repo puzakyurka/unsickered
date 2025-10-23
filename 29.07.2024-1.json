@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Brown",
+    "age": 8,
+    "address": {
+        "street": "Ryan Extensions",
+        "city": "Crystalville",
+        "state": "Massachusetts",
+        "zip": "51598"
+    },
+    "contact": {
+        "phone": "(359)817-6935x0617",
+        "servicePhone": "800380047"
+    },
+    "birthday": "2017-03-10",
+    "ip": "87.188.158.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Personal much state month. Lay war remember.\nCover picture upon involve candidate smile wonder reality. Arm be name Mr teacher. Glass blood capital.",
+        "bio": "Front step just else evening. Smile key energy consumer whom available. Degree some rock and buy sit learn. Occur buy score indeed."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
