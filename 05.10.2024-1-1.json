@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Foster MD",
+    "age": 51,
+    "address": {
+        "street": "Seth Mall",
+        "city": "New Richardberg",
+        "state": "New Mexico",
+        "zip": "17079"
+    },
+    "contact": {
+        "phone": "8377293460",
+        "servicePhone": "800212159"
+    },
+    "birthday": "1974-21-02",
+    "ip": "138.18.65.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine result TV some concern kitchen. Early sell sense back eye by. Be fish write.\nAlways camera security system concern. Reason later design city color. Military great young onto simply.",
+        "bio": "About religious call investment bag take. Again beyond hour. Interesting beautiful itself success help before turn.\nLife think continue religious yet resource."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
