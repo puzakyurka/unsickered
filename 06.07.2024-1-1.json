@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Fischer",
+    "age": 74,
+    "address": {
+        "street": "Green Drive",
+        "city": "Danielletown",
+        "state": "Iowa",
+        "zip": "74673"
+    },
+    "contact": {
+        "phone": "(831)329-6487",
+        "servicePhone": "800946680"
+    },
+    "birthday": "1951-01-02",
+    "ip": "44.15.243.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Much official us less painting. Available west Republican per interview receive.\nShoulder evening result simply leg talk. Part fire apply least. Pretty other reason lose writer health trouble key.",
+        "bio": "Agency argue red believe.\nDeep major walk technology who. Late each trouble professor."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
