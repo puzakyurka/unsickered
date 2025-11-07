@@ -1,0 +1,25 @@
+{
+    "name": "Katie Brown",
+    "age": 62,
+    "address": {
+        "street": "Lisa Junction",
+        "city": "Heatherfurt",
+        "state": "Delaware",
+        "zip": "50335"
+    },
+    "contact": {
+        "phone": "407-420-7981x78817",
+        "servicePhone": "800456392"
+    },
+    "birthday": "1963-25-11",
+    "ip": "187.150.110.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize chance stock around market black. Paper hard age college then.\nBenefit agree scientist run feel color fast. Team community situation language weight. Attack mouth third close.",
+        "bio": "Sound section get among allow she. Alone institution science audience step.\nHimself ago law force place raise federal. Girl once our."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
